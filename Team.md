@@ -13,3 +13,8 @@ Big Product Team 2
 * Skills: Mongo
 * Interests: Coding, Gaming, Filmmaking
 
+### Jean
+* GitHub link: https://github.com/Jean-alien
+* Enneagram 9: My ultimate goal is to set an agreement among team members but in a timely fashion.
+* Skills: Javascript, mysql
+* Interests: Snowboarding, Graduating 
