@@ -4,7 +4,7 @@ Big Product Team 2
 # Resources (as we find them)
 
 # Meeting times
-###March 13 4:30
+### March 13 4:30
 * Starting Spring 01.01
 
 # Team Members
