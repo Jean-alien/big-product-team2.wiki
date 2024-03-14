@@ -27,7 +27,7 @@ Big Product Team 2
 
 ![Jean-alien's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jean-alien&theme=algolia&show_icons=true&hide_border=false&layout=compact)
 
-<img src="[/img/myImg.png](https://github-readme-stats.vercel.app/api?username=Jean-alien&theme=nord&show_icons=true&hide_border=false&count_private=true.svg)" alt="Image" style="width:50%;height:50%;">
+<img src="https://github-readme-stats.vercel.app/api?username=Jean-alien&theme=nord&show_icons=true&hide_border=false&count_private=true.svg" width="50%" height="50%">
 
  ![title](/img/myImg.png){: width="100%" height="100%"}
 
