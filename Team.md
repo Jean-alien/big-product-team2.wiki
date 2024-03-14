@@ -17,11 +17,12 @@ Big Product Team 2
 ### Jean
 * GitHub link: https://github.com/Jean-alien
 * Enneagram 9: My ultimate goal is to set an agreement among team members but in a timely fashion.
-* Skills: Javascript, mysql
-* Interests: Snowboarding, Graduating 
-GitHub Status
+* Skills: Javascript, mysql 
+* Interests: Snowboarding ☃️, Graduating 👩‍🎓
+* GitHub Status
 
-![Jean-alien's Stats](https://github-readme-stats.vercel.app/api?username=Jean-alien&theme=algolia&show_icons=true&hide_border=false&count_private=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Jean-alien&theme=algolia&show_icons=true&hide_border=false&count_private=true")
 
 ![Jean-alien's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jean-alien&theme=algolia&show_icons=true&hide_border=false&layout=compact)
+
 
