@@ -12,7 +12,8 @@ Big Product Team 2
 * Enneagram 6 - This means I will be very focused on getting things done, however I tend to be risk adverse. 
 * Skills: Mongo
 * Interests: Coding, Gaming, Filmmaking
-*![Mel-Hart-Coder's Stats](https://github-readme-stats.vercel.app/api?username=Mel-Hart-Coder&theme=nord&show_icons=true&hide_border=false&count_private=true)
+* [GitHub Status](![Mel-Hart-Coder's Stats](https://github-readme-stats.vercel.app/api?username=Mel-Hart-Coder&theme=nord&show_icons=true&hide_border=false&count_private=true))
+![Mel-Hart-Coder's Stats](https://github-readme-stats.vercel.app/api?username=Mel-Hart-Coder&theme=nord&show_icons=true&hide_border=false&count_private=true)
 
 ### Jean
 * GitHub link: https://github.com/Jean-alien
