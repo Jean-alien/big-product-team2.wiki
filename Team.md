@@ -21,7 +21,7 @@ Big Product Team 2
 * Interests: Snowboarding ☃️, Graduating 👩‍🎓
 * GitHub Status
 
-<img src="https://github-readme-stats.vercel.app/api?username=Jean-alien&theme=nord&show_icons=true&hide_border=false&count_private=true.svg" width="80%" height="80%">
+<img src="https://github-readme-stats.vercel.app/api?username=Jean-alien&theme=nord&show_icons=true&hide_border=false&count_private=true.svg" width="40%" height="40%">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jean-alien&theme=nord&hide_border=false" >
 
