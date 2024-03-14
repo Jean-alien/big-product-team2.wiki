@@ -22,9 +22,7 @@ Big Product Team 2
 * GitHub Status
 
 <img src="https://github-readme-stats.vercel.app/api?username=Jean-alien&theme=nord&show_icons=true&hide_border=false&count_private=true.svg" width="45%" height="45%"><br>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jean-alien&theme=nord&hide_border=false" width="45%" height="45%"><br>
-
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jean-alien&theme=algolia&show_icons=true&hide_border=false&layout=compact" width="45%" height="45%">
 
 
