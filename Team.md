@@ -25,6 +25,6 @@ Big Product Team 2
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jean-alien&theme=nord&hide_border=false" width="45%" height="45%"><br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jean-alien&theme=algolia&show_icons=true&hide_border=false&layout=compact" width="42%" height="42%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jean-alien&theme=algolia&show_icons=true&hide_border=false&layout=compact" width="45%" height="45%">
 
 
