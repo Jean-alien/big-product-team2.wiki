@@ -21,8 +21,9 @@ Big Product Team 2
 * Interests: Snowboarding ☃️, Graduating 👩‍🎓
 * GitHub Status
 
-<img src="https://github-readme-stats.vercel.app/api?username=Jean-alien&theme=algolia&show_icons=true&hide_border=false&count_private=true")
+<img src="https://github-readme-stats.vercel.app/api?username=Jean-alien&theme=algolia&show_icons=true&hide_border=false&count_private=true")/>
 
 ![Jean-alien's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jean-alien&theme=algolia&show_icons=true&hide_border=false&layout=compact)
+
 
 
