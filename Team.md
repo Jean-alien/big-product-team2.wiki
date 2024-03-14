@@ -4,8 +4,8 @@ Big Product Team 2
 # Resources (as we find them)
 
 # Meeting times
-### March 13 4:30
-* Starting Spring 01.01
+### 2024 March 13 4:30pm-6:20pm
+* Starting Sprint 01.01
 
 # Team Members
 ### Mel
