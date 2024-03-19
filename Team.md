@@ -36,3 +36,9 @@ Big Product Team 2
 * GitHub link:https://github.com/KaitlinRenfroe 
 * Skills: Javascript, CSS, Python, C++, MongoDB
 * Interests: Reading 📚, Drawing ✏️, Video Games 🎮
+
+### Seungyeon
+* Enneagram 5: is called The Investigator. Type 5’s are studious and delve into unique interests and topics. They are great at giving feedback that is rational and unemotional. For Type Five’s, knowledge is comforting, and they often have specialized expertise and skill sets.
+* GitHub link: https://github.com/seungyeonchang
+* Skills: CSS, MongoDB, PHP, JavaScript
+* Interests: Video Games, Playing Sports
