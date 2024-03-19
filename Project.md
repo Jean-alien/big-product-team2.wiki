@@ -1,10 +1,10 @@
 # User Story
 
-# 👕 Large
+## 👕 Large
 
-## **As a** broke college student <br>
+**As a** broke college student <br>
 
-## **I want to** view, create, update, and delete flashcards 🗂️ <br>
+**I want to** view, create, update, and delete flashcards 🗂️ <br>
 
-## **So I can** study and ace my test 🤓 
+**So I can** study and ace my test 🤓 
 
