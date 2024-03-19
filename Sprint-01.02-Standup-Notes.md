@@ -1,5 +1,5 @@
 # Meeting with Scrum Master (Dr. Cumbie) Notes 
-# Met in classroom during class time (3:30pm-4:45pm) on March 19th, 2024
+## Met in classroom during class time (3:30pm-4:45pm) on March 19th, 2024
 
 * Suggests a cool name 
 * Improve User Story with more detail and better wording 
