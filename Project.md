@@ -1,4 +1,4 @@
 # Story
-Has this ever happened to you? You have a big test on w3schools.com CSS coming up. You go to login to your favorite free study software and spend hours putting in questions and answers so that you may study. You make the guide and do one practice test. Not bad, but you definitely need to study more. You go to take it again and **oh no** a text pops up telling you that the free software that you have depended on since high school is no longer free and that you have just used up the 'free trial'. 
-
-Well weep no more, for we are creating a study guide that will help you with flashcards and games and best part? It's completely free!
+**As a** user <br>
+**I want to** create, update, and delete flashcards <br>
+**So I can** study and ace my test
