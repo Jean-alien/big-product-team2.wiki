@@ -2,6 +2,8 @@
 Big Product Team 2
 
 # Resources (as we find them)
+[youtube for flashcards1](https://www.youtube.com/watch?v=mizkwuCqFsc)
+[youtube for flashcards2](https://www.youtube.com/watch?v=wtqbOFYivxw)
 
 # Meeting times
 ### 2024 March 13 4:30pm-6:20pm
