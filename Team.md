@@ -10,7 +10,9 @@ Big Product Team 2
 ### 2024 March 13 4:30pm-6:20pm
 * Starting Sprint 01.01
 ### Second Meeting
-### 2024 
+### 2024 March 19 3:30pm-4:45pm
+* Finishing Sprint 01.01
+* Meeting with Scrum Master (Sprint 01.02 Standup)
 
 # Team Members
 ### Mel
