@@ -6,8 +6,11 @@ Big Product Team 2
 [youtube for flashcards2](https://www.youtube.com/watch?v=wtqbOFYivxw)
 
 # Meeting times
+### First Meeting
 ### 2024 March 13 4:30pm-6:20pm
 * Starting Sprint 01.01
+### Second Meeting
+### 2024 
 
 # Team Members
 ### Mel
