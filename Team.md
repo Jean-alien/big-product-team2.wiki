@@ -28,3 +28,8 @@ Big Product Team 2
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jean-alien&theme=algolia&show_icons=true&hide_border=false&layout=compact" width="45%" height="45%">
 
 
+### Kaitlin 
+* Enneagram 1: The Reformer. This means I will be very detail-oriented with the work on this project and strive for the team to meet all criteria. 
+* GitHub link:https://github.com/KaitlinRenfroe 
+* Skills: Javascript, CSS, Python, C++, MongoDB
+* Interests: Reading 📚, Drawing ✏️, Video Games 🎮
