@@ -14,6 +14,10 @@ Big Product Team 2
 * Finishing Sprint 01.01
 * Meeting with Scrum Master (Sprint 01.02 Standup)
 
+### Third Meeting
+### 2024 April 2 3:30pm - 4:45pm
+* Starting Sprint 02.01
+
 # Team Members
 ### Mel
 * Enneagram 6 - This means I will be very focused on getting things done, however I tend to be risk adverse. 
