@@ -14,9 +14,12 @@ Big Product Team 2
 * Finishing Sprint 01.01
 * Meeting with Scrum Master (Sprint 01.02 Standup)
 
-### Third Meeting
-### 2024 April 2 3:30pm - 4:45pm
+### Third Meeting 
+### 2024 April 2 (via Groupchat)
 * Starting Sprint 02.01
+* Reinviting Dr. Cumbie to our Git repository.
+* Deciding on the name of our Quiz app 🦉Ubiquiz
+* Creating a Github.io & Render webpage. 
 
 # Team Members
 ### Mel
