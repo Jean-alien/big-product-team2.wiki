@@ -21,6 +21,13 @@ Big Product Team 2
 * Deciding on the name of our Quiz app 🦉Ubiquiz
 * Creating a Github.io & Render webpage. 
 
+### Fourth Meeting
+### 2024 April 16
+* Starting Sprint 02.03 REVIEW / PLANNING
+* Meeting with Scrum Master
+* Adding a click function to flashcards
+* Adding login/logout and new memeber registration functionalities
+
 # Team Members
 ### Mel
 * Enneagram 6 - This means I will be very focused on getting things done, however I tend to be risk adverse. 
